@@ -3,8 +3,9 @@
 
 ## Goals and concept
 * [💡Goals](https://github.com/sasjakoning/github-portfolio/wiki/goals)
-* [🎨 Design](https://github.com/sasjakoning/github-portfolio/wiki/design)
+* [👾 Concept](https://github.com/sasjakoning/github-portfolio/wiki/concept)
 * [🔖 Requirements](https://github.com/sasjakoning/github-portfolio/wiki/requirements)
+* [🎨 Design](https://github.com/sasjakoning/github-portfolio/wiki/design)
 
 ## Feedback
 * [👾 Feedback sessions](https://github.com/sasjakoning/github-portfolio/wiki/feedback)

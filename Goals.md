@@ -1,4 +1,3 @@
-# Goals
 
 There are several things I want to learn and achieve during this project. I will be using this list to keep track of my progress.
 

@@ -1,4 +1,3 @@
-# Sources
 
 There are several sources I used to create this project. 
 
